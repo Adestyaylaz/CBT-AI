@@ -1,0 +1,2 @@
+token,nim,id_soal,jawaban,skor,catatan
+ALGO2026,6726610001,4,"Karena soal esai membutuhkan pemeriksaan dan penilaian manual oleh dosen atau admin. Status MENUNGGU KOREKSI berarti jawaban belum dinilai, sedangkan FINAL berarti seluruh jawaban sudah diperiksa dan nilai akhir sudah ditetapkan.",40,"Jawaban tepat, lengkap, dan mampu menjelaskan perbedaan status MENUNGGU KOREKSI dan FINAL dengan jelas."

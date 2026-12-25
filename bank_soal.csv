@@ -1,0 +1,5 @@
+id_soal,id_dosen,jenis,pertanyaan,opsi_a,opsi_b,opsi_c,opsi_d,kunci,bobot
+1,DSN-01,PG,Struktur kontrol manakah yang digunakan untuk mengambil keputusan berdasarkan kondisi boolean dalam flowchart sistem?,Terminator (Oval),Decision / Percabangan (Belah Ketupat),Input/Output (Jajar Genjang),Proses (Persegi Panjang),B,20
+2,DSN-01,PG,"Pada alur validasi token ujian mahasiswa, berapa batas maksimal percobaan salah input token sebelum akses ditolak?",1 kali percobaan,2 kali percobaan,Kurang dari 3 kali percobaan (maksimal 3x),Tidak Terbatas,C,20
+3,DSN-01,PG,Manakah tipe data yang paling tepat untuk menyimpan NIM mahasiswa (10 digit) agar angka nol di depan tidak hilang?,INTEGER,FLOAT,VARCHAR/STRING,BOOLEAN,A,20
+4,DSN-01,ESAI,Jelaskan mengapa sistem memisahkan status hasil ujian menjadi 'MENUNGGU KOREKSI' dan 'FINAL' ketika terdapat soal bertipe Esai!,,,,,,40
