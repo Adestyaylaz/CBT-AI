@@ -25,7 +25,7 @@ python cbt_ai.py
 ## Akun Uji (fiktif)
 
 - Dosen: `DSN-01` / `1234`
-- Dosen: 'DSN-02'/ '5678'
+- Dosen: `DSN-02` / `5678`
 - Admin: PIN `admin123`
 - Mahasiswa: NIM 10 digit yang didaftarkan admin
 
