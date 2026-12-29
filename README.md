@@ -1,4 +1,4 @@
-# CBT-AI - Kelompok 2
+# CBT-AI - Kelompok 7
 
 ## Deskripsi
 Aplikasi ujian (CBT) berbasis terminal dengan Python: bank soal dosen, verifikasi pembayaran, ujian dengan token, dan penilaian PG &amp; esai.
@@ -24,7 +24,8 @@ python cbt_ai.py
 
 ## Akun Uji (fiktif)
 
-- Dosen: `D01` / `1234`
+- Dosen: `DSN-01` / `1234`
+- Dosen: 'DSN-02'/ '5678'
 - Admin: PIN `admin123`
 - Mahasiswa: NIM 10 digit yang didaftarkan admin
 
